@@ -1,9 +1,18 @@
-# React + Vite
+<img src="docs/banner.png" alt="IEMCS.ai Website: Website for iemcs.ai, built by a student team." width="100%">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Code for the [iemcs.ai](https://www.iemcs.ai/) website: programs, case studies, campus life, testimonials, contact, and blog pages on automation, IT services, IoT and robotics.
 
-Currently, two official plugins are available:
+**Built with:** React 18, Vite, Tailwind CSS, React Router
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-- For more information visit this website https://www.iemcs.ai/
+## Run it
+
+```bash
+git clone https://github.com/saugnik/IEMCS.ai.git
+cd IEMCS.ai
+npm install
+npm run dev
+```
+
+## Team
+
+Built together with [everyone who committed to this repository](https://github.com/saugnik/IEMCS.ai/graphs/contributors).
